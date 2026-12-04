@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-03 21:18 UTC",
+  "updated": "2026-12-04 10:55 UTC",
   "methodology": "MA breadth only \u2014 % of constituents above their 10/20/50-day MA. No composite scoring.",
   "benchmarks": {
     "SPY": {
-      "price": 739.27,
+      "price": 739.18,
       "ma10": 1,
       "ma20": 1,
       "ma50": 0
